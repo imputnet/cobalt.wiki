@@ -1,6 +1,6 @@
 If you ended up here, cobalt's clipboard functionality probably does not work for you in Firefox. You can fix this by changing a single preference in `about:config`.
 
-## Steps to fix clipboard functionality:
+## Steps to fix clipboard functionality
 1. Go to `about:config`:  
 
    ![Screenshot showing about:config entered into address bar](https://github.com/wukko/cobalt/assets/71202418/9ad78612-a372-4949-aeac-99dfc41e273c)  
