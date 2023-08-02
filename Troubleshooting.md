@@ -2,7 +2,7 @@
 ```
 🚧 This page is work-in-progress. Expect more guides to be added in the future!
 ```
-You can fix many issues that occur while using cobalt yourself. This document aims to provide guides on how to fix most complicated of them.  
+If any issues occur while using cobalt, you can fix many of them yourself. This document aims to provide guides on how to fix most complicated of them.  
 Use wiki navigation on right to jump between solutions.  
 
 ## How to fix clipboard pasting in Firefox
